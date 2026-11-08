@@ -1,10 +1,76 @@
-node_modules
-.next
+
+# Dependencies
+node_modules/
+jspm_packages/
+.pnpm-store/
+
+# Next.js
+.next/
 .next-*
-.data
-next-env.d.ts
-*.tsbuildinfo
-*.log
+out/
+
+# Environment variables
 .env
-.env*.local
-coverage
+.env.*
+!.env.example
+
+# Build and generated files
+dist/
+build/Release/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Testing and caches
+.nyc_output/
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.turbo/
+.vite/
+.vitepress/
+.astro/
+.nuxt/
+.svelte-kit/
+.docusaurus/
+.serverless/
+.firebase/
+.dynamodb/
+.fusebox/
+.grunt/
+web_modules/
+bower_components/
+
+# Package manager
+.npm/
+*.tgz
+.yarn-integrity
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Other
+.data/
+.vscode-test/
+*.lcov
+*.tsbuildinfo
+report.*.json
+*.log
