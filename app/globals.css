@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0b1121;
+  --color-navy-deep: #060f1f;
+  --color-ink: #111827;
+  --color-brand: #2563eb;
+  --color-glass: rgba(255, 255, 255, 0.06);
+  --color-glass-border: rgba(255, 255, 255, 0.12);
+  --color-cyan: #22d3ee;
+  --color-violet: #8b5cf6;
+  --color-teal: #0d9488;
+  --color-tealx: #0d9488;
+  --font-sans:
+    "Inter", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+    "Segoe UI Emoji";
+}
+
+/* Design tokens. Dark mode swaps the values instead of fighting Tailwind. */
+:root {
+  --cc-bg: #f1f5f9;
+  --cc-surface: #ffffff;
+  --cc-surface-soft: #f8fafc;
+  --cc-surface-muted: #f1f5f9;
+  --cc-surface-strong: #e2e8f0;
+  --cc-border: #e2e8f0;
+  --cc-border-soft: #f1f5f9;
+  --cc-text: #0f172a;
+  --cc-text-strong: #0b1121;
+  --cc-text-muted: #64748b;
+  --cc-text-subtle: #94a3b8;
+  --cc-header: rgba(255, 255, 255, 0.9);
+  --cc-ring: #2563eb;
+}
+
+.dark-mode {
+  color-scheme: dark;
+  --cc-bg: #0b1121;
+  --cc-surface: #111c33;
+  --cc-surface-soft: #0f1a2e;
+  --cc-surface-muted: #16213a;
+  --cc-surface-strong: #1e2c48;
+  --cc-border: #24324f;
+  --cc-border-soft: #1b2740;
+  --cc-text: #e2e8f0;
+  --cc-text-strong: #f1f5f9;
+  --cc-text-muted: #94a3b8;
+  --cc-text-subtle: #7c8ba3;
+  --cc-header: rgba(11, 17, 33, 0.92);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--cc-bg);
+  color: var(--cc-text);
+}
+
+/* Visible keyboard focus everywhere, including icon-only buttons. */
+:focus-visible {
+  outline: 2px solid var(--cc-ring);
+  outline-offset: 2px;
+}
+
+/* Accessibility modes (driven by Settings) */
+.high-contrast {
+  --cc-bg: #000000;
+  --cc-surface: #0a0a0a;
+  --cc-surface-soft: #111111;
+  --cc-surface-muted: #141414;
+  --cc-border: #ffffff;
+  --cc-text: #ffffff;
+  --cc-text-strong: #ffffff;
+  --cc-text-muted: #f5f5f5;
+  --cc-text-subtle: #e5e5e5;
+  --cc-header: #000000;
+  --cc-ring: #ffff00;
+}
+.high-contrast body {
+  background: #000;
+  color: #fff;
+}
+.high-contrast a {
+  text-decoration: underline;
+}
+.high-contrast .bg-white,
+.high-contrast .bg-slate-50,
+.high-contrast .bg-slate-100,
+.high-contrast .bg-blue-50 {
+  background: #000;
+  color: #fff;
+}
+.high-contrast .text-navy,
+.high-contrast .text-slate-900,
+.high-contrast .text-slate-800,
+.high-contrast .text-slate-700,
+.high-contrast .text-slate-600,
+.high-contrast .text-slate-500,
+.high-contrast .text-slate-400,
+.high-contrast .text-slate-300 {
+  color: #fff;
+}
+.high-contrast .border-slate-100,
+.high-contrast .border-slate-200 {
+  border-color: #fff;
+}
+
+.blind-mode body {
+  filter: grayscale(100%) contrast(1.3);
+}
+.cb-protanopia body {
+  filter: hue-rotate(-30deg) contrast(1.2);
+}
+.cb-deuteranopia body {
+  filter: hue-rotate(-60deg) contrast(1.2);
+}
+.cb-tritanopia body {
+  filter: hue-rotate(180deg) contrast(1.2);
+}
+.screen-reader .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Dark theme tokens applied to the Tailwind palette.
+   Unlayered rules win over Tailwind's utility layer, so no !important needed. */
+.dark-mode body {
+  background: var(--cc-bg);
+  color: var(--cc-text);
+}
+.dark-mode .bg-white,
+.dark-mode .bg-white\/95,
+.dark-mode .bg-white\/90,
+.dark-mode .bg-white\/80,
+.dark-mode .bg-white\/60,
+.dark-mode .bg-white\/50 {
+  background: var(--cc-surface);
+}
+.dark-mode .bg-slate-50,
+.dark-mode .bg-slate-50\/70,
+.dark-mode .bg-slate-50\/60,
+.dark-mode .bg-slate-50\/50,
+.dark-mode .bg-slate-50\/40,
+.dark-mode .bg-slate-100 {
+  background: var(--cc-surface-muted);
+}
+.dark-mode .border-slate-200,
+.dark-mode .border-slate-100 {
+  border-color: var(--cc-border);
+}
+.dark-mode .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--cc-border-soft);
+}
+.dark-mode .text-navy,
+.dark-mode .text-slate-900,
+.dark-mode .text-slate-800,
+.dark-mode .text-slate-700,
+.dark-mode .text-slate-600 {
+  color: var(--cc-text);
+}
+.dark-mode .text-slate-500,
+.dark-mode .text-slate-400 {
+  color: var(--cc-text-muted);
+}
+.dark-mode .text-slate-300 {
+  color: var(--cc-text-subtle);
+}
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+  background: var(--cc-surface-muted);
+  color: var(--cc-text);
+  border-color: var(--cc-border);
+}
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+  color: var(--cc-text-subtle);
+}
+.dark-mode header {
+  background: var(--cc-header);
+  border-color: var(--cc-border);
+}
+.dark-mode .shadow-sm,
+.dark-mode .shadow-lg,
+.dark-mode .shadow-xl,
+.dark-mode .shadow-2xl {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+.dark-mode .bg-blue-50,
+.dark-mode .bg-blue-50\/70,
+.dark-mode .bg-blue-50\/60,
+.dark-mode .bg-blue-50\/50 {
+  background: #15294a;
+}
+.dark-mode .bg-rose-50,
+.dark-mode .bg-rose-50\/50 {
+  background: #3a1622;
+}
+.dark-mode .bg-emerald-50,
+.dark-mode .bg-emerald-50\/60 {
+  background: #10302a;
+}
+.dark-mode .bg-amber-50,
+.dark-mode .bg-amber-50\/60 {
+  background: #3a2a10;
+}
+.dark-mode .bg-teal-50 {
+  background: #0f2f2c;
+}
+.dark-mode .bg-violet-50 {
+  background: #261a44;
+}
