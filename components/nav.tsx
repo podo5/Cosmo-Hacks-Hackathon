@@ -159,12 +159,12 @@ export function Sidebar({
           <Shield className="h-3.5 w-3.5 text-blue-400" />
           <span>Student Council · Together for a better campus</span>
         </div>
-        <Link
+        <a
           href="/switch?id=logout"
           className="mt-1 block rounded-xl px-3 py-2 text-xs font-semibold text-slate-400 transition hover:bg-white/5 hover:text-white"
         >
           Sign out
-        </Link>
+        </a>
       </div>
     </aside>
   );

@@ -107,6 +107,7 @@ export default async function Login() {
                 <Link
                   key={u.id}
                   href={`/switch?id=${u.id}`}
+                  prefetch={false}
                   className={cn(
                     "group flex items-center gap-3 rounded-2xl border bg-white p-3.5 transition hover:border-blue-300 hover:shadow-md",
                     p.id === "u_ben" ? "border-emerald-300 ring-1 ring-emerald-200" : "border-slate-200",

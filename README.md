@@ -13,6 +13,7 @@ Rather than functioning as just another social networking application or school 
 ## ✨ Key Features
 
 ### 1. CampusFeed
+
 - Create and share posts.
 - Like, comment on and save posts.
 - Discover announcements and updates.
@@ -20,6 +21,7 @@ Rather than functioning as just another social networking application or school 
 - Report content and access official announcements.
 
 ### 2. Campus Communities
+
 - Discover school clubs, societies, teams and committees.
 - Explore organisation profiles and activities.
 - Apply for membership.
@@ -27,6 +29,7 @@ Rather than functioning as just another social networking application or school 
 - Participate in club discussions.
 
 ### 3. EventHub
+
 - Browse and search upcoming events.
 - Register for activities.
 - Manage event applications and approvals.
@@ -34,18 +37,21 @@ Rather than functioning as just another social networking application or school 
 - Access QR-based check-in and calendar downloads.
 
 ### 4. TeamFinder
+
 - Discover recruitment opportunities.
 - Explore required skills and roles.
 - Apply to join teams.
 - Review and manage applications.
 
 ### 5. Student Profiles
+
 - Showcase skills and interests.
 - Display organisation memberships.
 - Highlight achievements and participation.
 - Connect with other students.
 
 ### 6. CouncilConnect
+
 - Manage student council responsibilities and tasks.
 - Coordinate activities and departments.
 - Review suggestions.
@@ -53,13 +59,16 @@ Rather than functioning as just another social networking application or school 
 - Support communication between student leadership and school administration.
 
 ### 7. Knowledge Exchange
+
 A collaborative resource-sharing space for students to:
+
 - Share study notes and revision resources.
 - Exchange previously completed and released answer sheets.
 - Discover subject-specific learning materials.
 - Access resources shared by students from different grades.
 
 ### 8. Additional Platform Features
+
 - Direct messaging with attachments and voice notes.
 - Personal calendar.
 - Notifications and activity updates.
@@ -88,6 +97,7 @@ Role-based access ensures that different users have permissions appropriate to t
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js 18.18 or later
 - npm
 - Git
@@ -201,4 +211,4 @@ Sorum aims to make school life more connected by bringing together the people, o
 **Category:** Education Technology / Student Community Platform  
 **Purpose:** Improving student engagement, collaboration and participation in school life.
 
-*Built with the belief that every student should have a place to connect, contribute and belong.*
+_Built with the belief that every student should have a place to connect, contribute and belong._

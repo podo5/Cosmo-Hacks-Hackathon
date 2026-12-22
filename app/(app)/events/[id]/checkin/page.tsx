@@ -76,7 +76,10 @@ export default async function CheckInPage({ params }: Props) {
           {fmtDateFull(event.startsAt)} · {fmtTime(event.startsAt)} · {event.venue}
         </p>
 
-        <div className="mx-auto mt-6 w-fit rounded-2xl border border-slate-200 bg-white p-4">{qrSvg}</div>
+        <div
+          className="mx-auto mt-6 w-fit rounded-2xl border border-slate-200 bg-white p-4"
+          dangerouslySetInnerHTML={{ __html: qrSvg }}
+        />
 
         <p className="mt-4 text-xs text-slate-400">
           Attendees scan the QR to check themselves in. This page is only visible to event organisers.
